@@ -77,3 +77,13 @@ body:has(dialog[open]){overflow:hidden}
 @media(max-width:950px){.wrap{width:90%}.gallery{aspect-ratio:.9}.slide img{object-position:50% 73%}.arrows{display:none}.hero{grid-template-columns:47% 49%}.intro p{font-size:15px}.identity{font-size:14px}.numbers div{padding:0}}
 @media(max-width:740px){nav{height:68px}.links{display:none}.brand{font-size:32px}.contact{padding:7px 15px}.hero,.pair,.numbers,.about{grid-template-columns:1fr;gap:32px}.hero{padding:34px 0 42px}.identity img{width:48px;height:48px}.identity{font-size:13px}h1{font-size:clamp(52px,14.7vw,86px);margin:19px 0}.cta{margin-top:19px;padding:12px 20px;font-size:14px}.gallery{aspect-ratio:1.07;border-radius:16px}.slide img{object-position:50% 67%}.arrows{display:flex;bottom:6%}.arrows button{width:36px;height:36px}.play{gap:10px}.play small{font-size:8px;letter-spacing:1px}i{width:40px;height:40px}.tabs button{font-size:13px}.block{padding:44px 0}.numbers{gap:15px}.about img{width:140px;border-radius:50%}.contacts{font-size:14px}.kicker{font-size:10px}.tag{font-size:9px}}
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*{transition:none!important}}
+.extras .still{aspect-ratio:1.28}
+.extras .still img{object-position:50% 31%}
+.extras [data-film=mercedes] img{object-position:50% 67%}
+.extras i{position:absolute;bottom:7%;left:5%;width:46px;height:46px;box-shadow:0 3px 20px #0005}
+.extras .still span{position:absolute;right:5%;bottom:8%;padding:3px 9px;background:#080b0ee0;color:white;border-radius:6px;font-size:13px;font-variant-numeric:tabular-nums}
+.credit{font-size:13px;color:#939ea9}
+.extras .pair{margin-bottom:24px}
+.extras h3{line-height:1.3}
+
+
